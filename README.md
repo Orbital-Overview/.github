@@ -1,55 +1,38 @@
-# 🌌 Orbital Overview - Unraveling the Future of Weather Forecasting 🚀
+# Orbital Overview · Earth Intelligence
 
-![Orbital Overview](https://www.orbitaloverview.com/lib/js/imgs/transparent-logo.png)
+**See Beyond the Surface.**
 
-**Orbital Overview** embarks on a cosmic voyage to redefine weather forecasting. Utilizing the formidable power of NOAA's data systems, we present an immersive and dynamic experience in meteorological intelligence.
+[![Orbital Overview Earth Intelligence Platform, Earth with luminous orbital rings](https://orbitaloverview.com/lib/js/OrbitalOverviewShare-earth-intelligence.jpg)](https://orbitaloverview.com/)
 
----
+Explore the connections between weather, land, water and atmosphere. Orbital Overview combines free scientific maps, local forecasts and forecast-model playback in a unified interactive map.
 
-## 🌠 Features: Navigating the Meteorological Cosmos
+[Explore the live map](https://orbitaloverview.com/weatherradar) · [Earth Intelligence directory](https://orbitaloverview.com/earth-intelligence/) · [Find your forecast](https://orbitaloverview.com/places)
 
-**Embark on an Interstellar Expedition with Orbital Overview:**
+## Explore beyond weather
 
-- `🌍 Automated Geolocation Tracking`: Precise weather forecasts aligning with your space-time coordinates.
-- `🔄 Hourly Temporal Updates`: Stay a step ahead in the time continuum with constant weather predictions.
-- `🔭 7-Day Stellar Forecasts`: Chart your journey through the upcoming week with detailed weather insights.
-- `🛰 Real-Time Data Transmission`: Directly linked with NOAA's satellite network for unparalleled accuracy.
-- `🌦 Interactive Weather Radar`: A visual odyssey through the clouds and weather phenomena.
+- **Weather and atmosphere:** precipitation radar, station NEXRAD Level II, official warnings, storm reports and forecast models.
+- **Oceans:** modeled surface current speed and direction, forecast playback and sea surface temperature analysis.
+- **Land and water:** topographic context, soil moisture, drought, snowpack and floodplain layers.
+- **Earth monitoring:** reported earthquakes and tropical cyclone information.
 
----
+Explore the [earthquake map](https://orbitaloverview.com/maps/earthquakes/), [ocean currents](https://orbitaloverview.com/maps/ocean-currents/), [sea surface temperatures](https://orbitaloverview.com/maps/sea-surface-temperature/) and [topographic map](https://orbitaloverview.com/maps/topographic/).
 
-## 🛸 Engage with Orbital Overview
+Weather forecasts remain central: local hourly and seven-day forecasts sit alongside HRRR, RRFS, GDPS and GFS model guidance. GFS playback extends up to 384 hours from the model run. Availability and resolution vary, and forecast detail becomes less certain at longer ranges.
 
-Prepare your instruments and set coordinates to:
+## Free scientific layers, optional Pro workspaces
 
-- [**Home - The Command Center**](https://www.orbitaloverview.com/index.html)
-- [**Hourly Weather - The Temporal Scanner**](https://www.orbitaloverview.com/hourlyweather.html)
-- [**7 Day Forecast - Weather Radar**](https://www.orbitaloverview.com/weatherradar)
-- [**7 Day Forecast - The Star Chart**](https://www.orbitaloverview.com/7dayweatherforecast.html)
+Scientific map layers and local forecasts remain free. Orbital Pro Beta adds workspace conveniences such as four-map comparison, saved layouts, import/export, advanced shortcuts and website ad removal. See [pricing and availability](https://orbitaloverview.com/pricing) for current terms and release status.
 
----
+The native iPhone app remains a development build. Historical Level II archive browsing and server-sent weather notifications are not publicly launched.
 
-## 📡 Establish Communication
+## Understand the data
 
-Connect with our crew for more intergalactic insights:
+Observations, model analyses and forecasts are different kinds of information. Check each layer’s timestamp, coverage and legend. Station Level II is not a nationwide Level II composite. Ocean models do not replace navigation charts or resolve every harbor current.
 
-- **Email**: [info@orbitaloverview.com](mailto:info@orbitaloverview.com)
-- **Facebook**: [Explore Orbital Overview](https://www.facebook.com/OrbitalOverview)
-- **LinkedIn**: [Join Our Constellation](https://www.linkedin.com/company/orbitaloverview)
+We prioritize authoritative scientific datasets, including NOAA, NASA and USGS products. Orbital Overview is independent and is not endorsed by those agencies. Read the [data sources and licenses](https://orbitaloverview.com/data-sources) and [weather radar guide](https://orbitaloverview.com/guides/weather-radar).
 
----
+## Behind Orbital Overview
 
-## 🌌 Contribute to the Mission
+Created by Jesse Conner, developer and innovator, and an atmospheric science graduate of the University of North Carolina Asheville.
 
-Your insights and innovations are key to our galactic exploration! For mission details, check our [contributing guidelines](CONTRIBUTING.md).
-
----
-
-## 🌟 Acknowledgements: The Pillars of Our Galaxy
-
-In appreciation of the celestial entities guiding us:
-
-- **NOAA**: Our North Star for weather data.
-- **Contributors & Galactic Community**: Navigating the course of Orbital Overview through the cosmos.
-
----
+[About](https://orbitaloverview.com/about) · [Contact](https://orbitaloverview.com/contact) · [Explore all maps](https://orbitaloverview.com/earth-intelligence/)
